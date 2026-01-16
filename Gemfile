@@ -50,7 +50,7 @@ gem "simple_form", "~> 5.4"
 gem "devise", "~> 4.9"
 
 # LLM Integration
-gem "ruby_llm", "~> 1.9"
+gem "ruby_llm", "~> 1.10"
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
