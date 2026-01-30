@@ -47,7 +47,7 @@ gem "font-awesome-sass", "~> 6.7"
 gem "simple_form", "~> 5.4"
 
 # Authentication
-gem "devise", "~> 4.9"
+gem "devise", "~> 5.0"
 
 # LLM Integration
 gem "ruby_llm", "~> 1.9"
